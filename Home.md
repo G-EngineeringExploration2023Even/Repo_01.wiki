@@ -1,4 +1,4 @@
-| ![Profile Image](link_to_image) | **Name:** Your Name |
+| ![Profile Image] | **Name:** Your Name |
 | :----------------------------: | :----------------: |
 |                             **Location:**   |  Your Location |
 |                               **Occupation:**  | Your Occupation |
